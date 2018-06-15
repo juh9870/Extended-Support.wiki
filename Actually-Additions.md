@@ -1,6 +1,5 @@
 Parameters marked `*like so*` are optional and can be left out 
 
-***
 ```
 //Atomic Reconstructor 
 //OutputStack, InputStack/OreDict, Energy 
