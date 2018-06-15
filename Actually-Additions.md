@@ -19,7 +19,7 @@ mods.actuallyadditions.BallOfFur.addReturn(<minecraft:string>, <minecraft:coal:1
 mods.actuallyadditions.BallOfFur.removeReturn(<minecraft:coal>); 
 //None 
 mods.actuallyadditions.BallOfFur.removeAll() 
-```
+
 //Crusher 
 //OutputStack, InputStack, ***Output2Stack,  Output2Chance*** 
 mods.actuallyadditions.Crusher.addRecipe(<minecraft:iron_ingot>, <minecraft:iron_ore>, <minecraft:stone>, 50); 
@@ -35,3 +35,4 @@ mods.actuallyadditions.TreasureChest.addLoot(<minecraft:dirt>, 50, 1, 64);
 mods.actuallyadditions.TreasureChest.removeLoot(<minecraft:gold>); 
 //None 
 mods.actuallyadditions.TreasureChest.removeAll()
+```
